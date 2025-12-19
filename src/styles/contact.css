@@ -1,0 +1,47 @@
+@import url("./base.css");
+
+.page {
+    padding: 20px
+}
+
+.form {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+    padding: 18px;
+    border-radius: 10px;
+    max-width: 720px
+}
+
+.form label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--muted);
+    font-size: 14px
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    background: transparent;
+    color: var(--text);
+    margin-bottom: 12px
+}
+
+.form-actions {
+    margin-top: 8px
+}
+
+.message {
+    margin-top: 12px;
+    color: var(--muted)
+}
+
+.message.error {
+    color: #ff6b6b
+}
+
+.message.success {
+    color: #6ee7b7
+}

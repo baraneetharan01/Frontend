@@ -1,0 +1,23 @@
+using react html,css, js
+i need to create a "mern"project about about dark web things
+like the gun bomb and like those surfs
+the project should contain a home page, login page, contact page, product page and about page 
+project's pages should interactive and unique 
+as the  page should have contain like :-
+"Hero Section
+- Large banner image or slider
+- Clear main headline (what you sell / your USP)
+- Short subheading
+- Strong CTA button (Shop Now / Explore / Buy Now
+About Brand (Short Intro)
+- 2–3 lines about your brand
+- Focus on trust, quality, or purpose
+- Example: handmade, natural, eco-friendly, family-run
+ Product Categories / Collections
+- Show main categories
+- Use image + title
+- Clickable cards"
+and the project proper stucture of a react based app
+like node_model, src(page, style, )app.js app.cs ,, index.js index.css and all those stufs
+now, first create the stucture of the project
+and lets start with the home page first

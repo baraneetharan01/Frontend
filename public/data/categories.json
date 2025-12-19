@@ -1,0 +1,5 @@
+[
+  { "id": "c1", "title": "Communications", "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" },
+  { "id": "c2", "title": "Hardware", "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" },
+  { "id": "c3", "title": "Guides", "image": "https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" }
+]

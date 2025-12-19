@@ -1,0 +1,50 @@
+[
+    {
+        "id": "p1",
+        "title": "Encrypted Radio (Demo)",
+        "category": "Hardware",
+        "price": "199.00",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1",
+        "description": "Secure communication device — demo listing for learning purposes only."
+    },
+    {
+        "id": "p2",
+        "title": "Secure USB (Demo)",
+        "category": "Hardware",
+        "price": "49.00",
+        "image": "https://images.unsplash.com/photo-1587825140708-0a1b6a0b2c9a?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1",
+        "description": "Encrypted storage demonstration item. (Demo only)"
+    },
+    {
+        "id": "p3",
+        "title": "Privacy Guide (Demo)",
+        "category": "Guides",
+        "price": "9.99",
+        "image": "https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1",
+        "description": "A short guide about privacy concepts — fictional demo content."
+    },
+    {
+        "id": "p4",
+        "title": "Replica Firearm (Demo)",
+        "category": "Hardware",
+        "price": "499.00",
+        "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1",
+        "description": "Fictional, non-functional replica for demonstration only — no instructions or sale provided."
+    },
+    {
+        "id": "p5",
+        "title": "Dummy Time Device (Demo)",
+        "category": "Misc",
+        "price": "999.00",
+        "image": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1",
+        "description": "Prop device for visual/demo use only — fictional item."
+    },
+    {
+        "id": "p6",
+        "title": "Obscure Toolkit (Demo)",
+        "category": "Hardware",
+        "price": "79.00",
+        "image": "https://images.unsplash.com/photo-1544396821-14f7b9c4d2b3?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1",
+        "description": "Assorted components and parts for demo purposes only."
+    }
+]
